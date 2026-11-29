@@ -290,6 +290,13 @@ table{border-collapse:separate;border-spacing:0}
 .hub-link-btn{display:inline-block;background:#2563eb;color:#fff!important;border:1px solid #2563eb;border-radius:999px;padding:9px 13px;font-weight:800;font-size:13px;text-decoration:none}
 .hub-link-btn:hover{background:#1d4ed8}
 
+/* Live Trackers nav button - deliberately a different colour (amber,
+   not the blue used for the cross-hub link) so it stands out from the
+   rest of the nav as something sites need to go act on. */
+nav button.tracker-nav-btn{background:#d97706;border-color:#d97706}
+nav button.tracker-nav-btn:hover{background:#b45309}
+nav button.tracker-nav-btn.active{background:#fff;color:#b45309}
+
 /* Quarter-width card (4 across on a 12-col grid), and a compact leader-row
    variant for the Rankings cards at that width - the default leader-row's
    fixed-width pct/progress columns don't fit a card this narrow. */
