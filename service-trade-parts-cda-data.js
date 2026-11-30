@@ -238,7 +238,7 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
         "Period": "Q1",
         "Working Days": 63,
         "Days to Date": 63,
-        "SMROE Sales Out To Date*": 29312.109500000006,
+        "SMROE Sales Out To Date*": 29312.1095,
         "SMROE Sales Out (Forecast)*": 29312.109500000006,
         "SMROE Target": 28979.9682,
         "Target % Achieved (Forecast)*": 1.0114610650262896,
@@ -260,7 +260,7 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 52880.0006,
+        "SMROE Sales Out To Date*": 52880.000599999985,
         "SMROE Sales Out (Forecast)*": 52880.00060000001,
         "SMROE Target": 28306.0155,
         "Target % Achieved (Forecast)*": 1.8681541596697,
@@ -270,27 +270,27 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 8,
-        "SMROE Sales Out To Date*": 2875.2816,
-        "SMROE Sales Out (Forecast)*": 23002.2528,
+        "Days to Date": 42,
+        "SMROE Sales Out To Date*": 41120.52150000001,
+        "SMROE Sales Out (Forecast)*": 66973.18503999998,
         "SMROE Target": 29148.4563,
-        "Target % Achieved (Forecast)*": 0.7891413721281698,
-        "Target Reward %*": 0.05,
-        "Reward Payable*": 1150.11264
+        "Target % Achieved (Forecast)*": 2.2976580423574604,
+        "Target Reward %*": 0.12,
+        "Reward Payable*": 8036.782204799998
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 197,
-        "SMROE Sales Out To Date*": 122640.42230000003,
-        "SMROE Sales Out (Forecast)*": 142767.39350000003,
-        "SMROE Target": 112325.4582,
-        "Target % Achieved (Forecast)*": 1.27101545622718,
+        "Days to Date": 231,
+        "SMROE Sales Out To Date*": 160885.66220000008,
+        "SMROE Sales Out (Forecast)*": 186738.32574000006,
+        "SMROE Target": 112325.45819999998,
+        "Target % Achieved (Forecast)*": 1.6624755307697476,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 15521.929524000003
+        "Reward Payable*": 22408.599088799998
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-10-13T14:01:56.715636Z"
+    "importedAt": "2026-11-30T18:45:23.142Z"
   }
 ];
