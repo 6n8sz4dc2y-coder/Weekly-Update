@@ -20,59 +20,59 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
         "Working Days": 63,
         "Days to Date": 63,
         "SMROE Sales Out To Date*": 359516.66660000006,
-        "SMROE Sales Out (Forecast)*": 359516.66660000006,
+        "SMROE Sales Out (Forecast)*": 359516.66659999994,
         "SMROE Target": 356480.3373,
-        "Target % Achieved (Forecast)*": 1.0085175225175036,
+        "Target % Achieved (Forecast)*": 1.0085175225175034,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 43141.999992000005
+        "Reward Payable*": 43141.99999199999
       },
       {
         "Period": "Q2",
         "Working Days": 61,
         "Days to Date": 61,
-        "SMROE Sales Out To Date*": 329298.4623,
-        "SMROE Sales Out (Forecast)*": 329298.4623,
+        "SMROE Sales Out To Date*": 329298.46230000013,
+        "SMROE Sales Out (Forecast)*": 329298.46230000013,
         "SMROE Target": 318483.4019,
-        "Target % Achieved (Forecast)*": 1.033958003260075,
+        "Target % Achieved (Forecast)*": 1.0339580032600755,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 39515.815476
+        "Reward Payable*": 39515.81547600001
       },
       {
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 351964.9238000001,
-        "SMROE Sales Out (Forecast)*": 351964.92379999993,
+        "SMROE Sales Out To Date*": 351964.92380000016,
+        "SMROE Sales Out (Forecast)*": 351964.9238000001,
         "SMROE Target": 348190.09660000005,
-        "Target % Achieved (Forecast)*": 1.0108412824972917,
+        "Target % Achieved (Forecast)*": 1.010841282497292,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 42235.79085599999
+        "Reward Payable*": 42235.790856000014
       },
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 37,
-        "SMROE Sales Out To Date*": 212627.60669999995,
-        "SMROE Sales Out (Forecast)*": 366561.79338,
+        "Days to Date": 42,
+        "SMROE Sales Out To Date*": 243410.43640000004,
+        "SMROE Sales Out (Forecast)*": 371342.44093000004,
         "SMROE Target": 358552.8973,
-        "Target % Achieved (Forecast)*": 1.0223367211374086,
+        "Target % Achieved (Forecast)*": 1.0356698934140784,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 43987.415205599995
+        "Reward Payable*": 44561.092911600004
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 226,
-        "SMROE Sales Out To Date*": 1253407.6594000002,
-        "SMROE Sales Out (Forecast)*": 1407341.8460799993,
-        "SMROE Target": 1381706.7331000003,
-        "Target % Achieved (Forecast)*": 1.018553222884341,
+        "Days to Date": 231,
+        "SMROE Sales Out To Date*": 1284190.4891000001,
+        "SMROE Sales Out (Forecast)*": 1412122.4936300002,
+        "SMROE Target": 1381706.7331,
+        "Target % Achieved (Forecast)*": 1.022013181090722,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 168881.0215296
+        "Reward Payable*": 169454.6992356
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-11-23T10:45:30.384Z"
+    "importedAt": "2026-11-30T18:43:25.965Z"
   },
   {
     "cda": "South Manchester",
@@ -92,29 +92,29 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
         "Period": "Q1",
         "Working Days": 63,
         "Days to Date": 63,
-        "SMROE Sales Out To Date*": 171692.8762,
-        "SMROE Sales Out (Forecast)*": 171692.87619999997,
+        "SMROE Sales Out To Date*": 171692.87620000006,
+        "SMROE Sales Out (Forecast)*": 171692.87619999994,
         "SMROE Target": 164901.5403,
-        "Target % Achieved (Forecast)*": 1.0411841871679592,
+        "Target % Achieved (Forecast)*": 1.041184187167959,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 20603.145143999995
+        "Reward Payable*": 20603.14514399999
       },
       {
         "Period": "Q2",
         "Working Days": 61,
         "Days to Date": 61,
-        "SMROE Sales Out To Date*": 162930.642,
-        "SMROE Sales Out (Forecast)*": 162930.64199999996,
-        "SMROE Target": 147324.8257,
-        "Target % Achieved (Forecast)*": 1.1059279468063201,
+        "SMROE Sales Out To Date*": 162930.64199999996,
+        "SMROE Sales Out (Forecast)*": 162930.64199999993,
+        "SMROE Target": 147324.82570000002,
+        "Target % Achieved (Forecast)*": 1.1059279468063197,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 19551.677039999995
+        "Reward Payable*": 19551.67703999999
       },
       {
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 165636.58519999994,
+        "SMROE Sales Out To Date*": 165636.58519999997,
         "SMROE Sales Out (Forecast)*": 165636.5852,
         "SMROE Target": 161066.6207,
         "Target % Achieved (Forecast)*": 1.0283731320626137,
@@ -124,28 +124,28 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 37,
-        "SMROE Sales Out To Date*": 86603.0239,
-        "SMROE Sales Out (Forecast)*": 147430.59345999995,
+        "Days to Date": 42,
+        "SMROE Sales Out To Date*": 96967.57069999997,
+        "SMROE Sales Out (Forecast)*": 145540.9758,
         "SMROE Target": 165860.27010000002,
-        "Target % Achieved (Forecast)*": 0.8888843203445376,
+        "Target % Achieved (Forecast)*": 0.8774914915564217,
         "Target Reward %*": 0.05,
-        "Reward Payable*": 7371.529672999999
+        "Reward Payable*": 7277.04879
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 226,
-        "SMROE Sales Out To Date*": 586863.1273000003,
-        "SMROE Sales Out (Forecast)*": 647690.69686,
-        "SMROE Target": 639153.2567999999,
-        "Target % Achieved (Forecast)*": 1.0133574224478554,
+        "Days to Date": 231,
+        "SMROE Sales Out To Date*": 597227.6741000005,
+        "SMROE Sales Out (Forecast)*": 645801.0792000005,
+        "SMROE Target": 639153.2568,
+        "Target % Achieved (Forecast)*": 1.0104009833780456,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 67402.74208099999
+        "Reward Payable*": 67308.26119799998
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-11-23T10:45:30.388Z"
+    "importedAt": "2026-11-30T18:43:25.969Z"
   },
   {
     "cda": "West Yorkshire",
@@ -166,28 +166,28 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
         "Working Days": 63,
         "Days to Date": 63,
         "SMROE Sales Out To Date*": 174139.5258,
-        "SMROE Sales Out (Forecast)*": 174139.52580000012,
-        "SMROE Target": 206821.48949999997,
-        "Target % Achieved (Forecast)*": 0.8419798456194764,
+        "SMROE Sales Out (Forecast)*": 174139.5258000001,
+        "SMROE Target": 206821.4895,
+        "Target % Achieved (Forecast)*": 0.841979845619476,
         "Target Reward %*": 0.05,
-        "Reward Payable*": 8706.976290000006
+        "Reward Payable*": 8706.976290000004
       },
       {
         "Period": "Q2",
         "Working Days": 61,
         "Days to Date": 61,
-        "SMROE Sales Out To Date*": 157846.07509999996,
-        "SMROE Sales Out (Forecast)*": 157846.07509999996,
+        "SMROE Sales Out To Date*": 157846.07509999993,
+        "SMROE Sales Out (Forecast)*": 157846.0751,
         "SMROE Target": 184776.5632,
-        "Target % Achieved (Forecast)*": 0.8542537666378673,
+        "Target % Achieved (Forecast)*": 0.8542537666378676,
         "Target Reward %*": 0.05,
-        "Reward Payable*": 7892.303754999998
+        "Reward Payable*": 7892.303755
       },
       {
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 193924.88769999996,
+        "SMROE Sales Out To Date*": 193924.8876999999,
         "SMROE Sales Out (Forecast)*": 193924.88769999996,
         "SMROE Target": 202011.6873,
         "Target % Achieved (Forecast)*": 0.9599686547442643,
@@ -197,28 +197,28 @@ window.SERVICE_DATA_TRADE_PARTS_CDA = [
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 37,
-        "SMROE Sales Out To Date*": 95957.30879999998,
-        "SMROE Sales Out (Forecast)*": 169320.71159999998,
+        "Days to Date": 42,
+        "SMROE Sales Out To Date*": 109325.7899,
+        "SMROE Sales Out (Forecast)*": 168864.30970999997,
         "SMROE Target": 208023.94,
-        "Target % Achieved (Forecast)*": 0.8139482003850133,
+        "Target % Achieved (Forecast)*": 0.811754213048748,
         "Target Reward %*": 0.05,
-        "Reward Payable*": 8466.03558
+        "Reward Payable*": 8443.215485499999
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 226,
-        "SMROE Sales Out To Date*": 621867.7973999998,
-        "SMROE Sales Out (Forecast)*": 695231.2001999996,
-        "SMROE Target": 801633.6800000003,
-        "Target % Achieved (Forecast)*": 0.8672679523644757,
+        "Days to Date": 231,
+        "SMROE Sales Out To Date*": 635236.2784999999,
+        "SMROE Sales Out (Forecast)*": 694774.7983100002,
+        "SMROE Target": 801633.6799999999,
+        "Target % Achieved (Forecast)*": 0.8666986126506065,
         "Target Reward %*": 0.05,
-        "Reward Payable*": 42518.555517999994
+        "Reward Payable*": 42495.735423499995
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-11-23T10:45:30.394Z"
+    "importedAt": "2026-11-30T18:43:25.973Z"
   },
   {
     "cda": "Lexus",
