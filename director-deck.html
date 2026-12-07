@@ -140,6 +140,12 @@ function statusLabel(p){ return p>=1?'On pace':p>=.9?'Slightly behind':'Behind p
 function pill(p){ return `<span class="status ${statusClass(p)}">${statusLabel(p)}</span>`; }
 function siteDisplay(c){ return c==='SQ' ? 'Salford' : c; }
 function plainPct(r){ return r.target ? r.actual/r.target : 0; }
+function togoHtml(actual, target){
+  const diff = target - actual;
+  return diff > 0
+    ? `<strong>${fmt(diff)}</strong>to go`
+    : `<strong>${fmt(Math.abs(diff))}</strong>ahead by`;
+}
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 const MONTHS = [{v:'oct',l:'October'},{v:'nov',l:'November'},{v:'dec',l:'December'}];
@@ -249,11 +255,10 @@ function forecastLine(actual, target){
   return `<div class="extra-line">Forecast <strong>${fmt(forecast)}</strong> / ${fmt(target)} &middot; <span class="variance ${cls}">${arrow} ${fmt(Math.abs(gap))} ${gap>=0?'over':'short'}</span></div>`;
 }
 function leagueRow(i, centre, mPct, mActual, mTarget, qActual, qTarget, qPct, qPace, highlight){
-  const togo = qTarget - qActual;
   return `<div class="leader-row"${highlight?' style="border-color:#2563eb;border-width:2px;background:#eff6ff"':''}>
     <div class="rank">${i+1}</div>
     <div class="centre">${esc(siteDisplay(centre))}<div class="mini">${mPct===null?'':`Month ${pct(mPct)} (${fmt(mActual)}/${fmt(mTarget)}) &middot; `}Qtr ${fmt(qActual)}/${fmt(qTarget)}</div></div>
-    <div class="togo"><strong>${fmt(Math.max(togo,0))}</strong>to go</div>
+    <div class="togo">${togoHtml(qActual, qTarget)}</div>
     <div class="pct">${pct(qPct)}</div>
     ${pill(qPace!==undefined?qPace:qPct)}
   </div>`;
@@ -356,7 +361,7 @@ function renderFleetBchSlide(rows, paceFn){
     return `<div class="leader-row"${hl?' style="border-color:#2563eb;border-width:2px;background:#eff6ff"':''}>
       <div class="rank">${i+1}</div>
       <div class="centre">${esc(siteDisplay(r.centre))}<div class="mini">${fmt(r.regs)} regs + ${fmt(r.activeOrders)} active orders</div></div>
-      <div class="togo"><strong>${fmt(Math.max(r.target-expected,0))}</strong>to go</div>
+      <div class="togo">${togoHtml(expected, r.target)}</div>
       <div class="pct">${pct(p)}</div>
       ${pill(rp)}
     </div>`;
