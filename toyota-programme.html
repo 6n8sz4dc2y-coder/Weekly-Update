@@ -126,6 +126,7 @@ const DEFAULTS = {
       parts:{actual:1630276,target:1838633}, accessories:{actual:272237,target:316690}, used:{actual:1131,target:1142}, spp:{actual:782,target:842},
       wrr:{actual:8704,target:9645}, tp:{forecast:686881,target:801634} }
   },
+  currentAt: '2026-12-07', prevAt: '2026-11-30',
   prev: {
     regs:{actual:813}, orders:{actual:580}, nonCounting:{actual:535}, parts:{actual:8260536}, accessories:{actual:1636115}, used:{actual:5549}, spp:{actual:3922},
     wrr:{actual:42540}, tp:{salesOut:2677540,forecast:2939437},
@@ -424,28 +425,34 @@ async function updateFromDashboard(){
     const wrr = progData.wrr.ytd.total;
     const tpTotal = (progData.tradeParts.rows||[]).find(r=>r.Period==='Total') || {};
 
-    // Snapshot the current auto figures as "last update" before overwriting them, so every
-    // auto figure keeps a week-on-week comparison against whatever was last pulled.
-    data.prev = data.prev || {};
-    data.prev.regs = { actual: data.regs.actual };
-    data.prev.orders = { actual: data.orders.actual };
-    data.prev.nonCounting = { actual: data.nonCounting.actual };
-    data.prev.parts = { actual: data.parts.actual };
-    data.prev.accessories = { actual: data.accessories.actual };
-    data.prev.used = { actual: data.used.actual };
-    data.prev.spp = { actual: data.spp.actual };
-    data.prev.wrr = { actual: data.wrr.actual };
-    data.prev.tp = { salesOut: data.tp.salesOut, forecast: data.tp.forecast };
-    data.prev.cda = data.prev.cda || {};
-    if (data.cda) {
-      Object.keys(data.cda).forEach(name => {
-        const c = data.cda[name];
-        data.prev.cda[name] = {
-          regs:{actual:c.regs.actual}, orders:{actual:c.orders.actual}, nonCounting:{actual:c.nonCounting.actual},
-          parts:{actual:c.parts.actual}, accessories:{actual:c.accessories.actual}, used:{actual:c.used.actual}, spp:{actual:c.spp.actual},
-          wrr:{actual:c.wrr.actual}, tp:{forecast:c.tp.forecast}
-        };
-      });
+    // Roll the week-on-week baseline forward only the first time we pull fresh figures on a
+    // given day. Clicking "Update" again the same day (or the very first click after this
+    // baseline-tracking code shipped) must not flatten "prev" to whatever's already current -
+    // that's what was producing "no change since last update" on every card.
+    const todayStr = new Date().toISOString().slice(0,10);
+    if (data.currentAt !== todayStr) {
+      data.prev = data.prev || {};
+      data.prev.regs = { actual: data.regs.actual };
+      data.prev.orders = { actual: data.orders.actual };
+      data.prev.nonCounting = { actual: data.nonCounting.actual };
+      data.prev.parts = { actual: data.parts.actual };
+      data.prev.accessories = { actual: data.accessories.actual };
+      data.prev.used = { actual: data.used.actual };
+      data.prev.spp = { actual: data.spp.actual };
+      data.prev.wrr = { actual: data.wrr.actual };
+      data.prev.tp = { salesOut: data.tp.salesOut, forecast: data.tp.forecast };
+      data.prev.cda = data.prev.cda || {};
+      if (data.cda) {
+        Object.keys(data.cda).forEach(name => {
+          const c = data.cda[name];
+          data.prev.cda[name] = {
+            regs:{actual:c.regs.actual}, orders:{actual:c.orders.actual}, nonCounting:{actual:c.nonCounting.actual},
+            parts:{actual:c.parts.actual}, accessories:{actual:c.accessories.actual}, used:{actual:c.used.actual}, spp:{actual:c.spp.actual},
+            wrr:{actual:c.wrr.actual}, tp:{forecast:c.tp.forecast}
+          };
+        });
+      }
+      data.prevAt = data.currentAt || data.prevAt;
     }
 
     data.regs.actual = regsActual; data.regs.target = regsTarget;
@@ -499,6 +506,8 @@ async function updateFromDashboard(){
       };
     });
 
+    data.currentAt = todayStr;
+
     const year = new Date().getFullYear();
     data.regsCutoff = new Date(year, cutoffMonth, 0).toLocaleDateString('en-GB', { day:'numeric', month:'long', year:'numeric' });
     const importedTimes = [progData.centre.ytd.importedAt, progData.wrr.ytd.importedAt, (progData.tradeParts||{}).importedAt]
@@ -508,7 +517,8 @@ async function updateFromDashboard(){
     }
 
     save(); buildForm(); render();
-    statusEl.textContent = 'Updated from dashboard just now.';
+    const baselineDate = data.prevAt ? new Date(data.prevAt).toLocaleDateString('en-GB', { day:'numeric', month:'long' }) : null;
+    statusEl.textContent = 'Updated from dashboard just now.' + (baselineDate ? ` Week-on-week baseline: ${baselineDate}.` : '');
   } catch(err){
     console.error(err);
     statusEl.textContent = 'Update failed: ' + err.message + '. Figures unchanged.';
