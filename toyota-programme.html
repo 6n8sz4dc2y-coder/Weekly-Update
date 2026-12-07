@@ -50,13 +50,6 @@ body{font-family:Inter,Arial,sans-serif;background:#e9e8e4;color:var(--navy)}
 .tiles{display:flex;gap:24px}
 .tile{flex:1;display:flex;flex-direction:column;gap:12px;background:var(--card);padding:36px 32px;border-radius:16px;border-top:10px solid var(--g);color:var(--navy)}
 .tile.a{border-top-color:var(--a)}.tile.r{border-top-color:var(--r)}
-.minis-wrap{display:flex;flex-direction:column;gap:20px;flex:1}
-.minis{display:flex;gap:24px}
-.mini{flex:1;display:flex;flex-direction:column;gap:6px;background:var(--card);padding:18px 20px;border-radius:14px;border-top:6px solid var(--g);color:var(--navy)}
-.mini.a{border-top-color:var(--a)}.mini.r{border-top-color:var(--r)}
-.mini .lbl2{font-size:16px;font-weight:600;color:var(--muted)}
-.mini .num2{font:600 44px/1 'Space Grotesk',Arial,sans-serif}
-.mini .p2{font-size:16px;line-height:1.3}
 .tile .name{font-size:28px;font-weight:600;line-height:1.3}
 .tile .num{font:600 120px/1 'Space Grotesk',Arial,sans-serif}
 .st{font-size:24px;font-weight:700}.st.g{color:var(--gt)}.st.a{color:var(--at)}.st.r{color:var(--rt)}
@@ -95,47 +88,22 @@ body{font-family:Inter,Arial,sans-serif;background:#e9e8e4;color:var(--navy)}
 </div>
 <script>
 const KEY = 'rrgToyotaPresentation';
-// Figures as at 7 December 2026. Update via "Update figures from dashboard", or override via "Edit figures".
-// Year-on-year is not shown - Toyota has not supplied last year's comparable data for this quarter.
-// Each click of "Update figures from dashboard" snapshots the current auto figures into `prev`/`cda.*.prev`
-// before overwriting them, so every auto figure always carries a week-on-week comparison against
-// whatever was last pulled - no manual last-year entry needed.
+// Figures as at November 2026. Update via "Update figures from dashboard", or override via "Edit figures".
 const DEFAULTS = {
-  period: 'Year to date 2026', regsCutoff: '7 December 2026', toyotaCutoff: '7 December 2026', q4CutoffMonth: 12,
-  regs: { actual: 844, target: 890 },
-  orders: { actual: 626, target: 916, month: 'December', monthActual: 34, monthTarget: 305 },
-  nonCounting: { actual: 537, target: 732 },
-  bch: [ { q: 'Q3', regs: 28, target: 66, activeOrders: 13 }, { q: 'Q4 to date', regs: 31, target: 58, activeOrders: 22 }, { q: '', regs: '', target: '', activeOrders: '' }, { q: '', regs: '', target: '', activeOrders: '' } ],
-  bchNote: 'Fleet BCH tracked from Q3 2026. Headline % includes active orders not yet registered.',
-  parts: { actual: 8439844, target: 8818623 },
-  accessories: { actual: 1662497, target: 1527780 },
-  used: { actual: 5618, target: 6165 },
-  spp: { actual: 4000, target: 4221 },
-  vcfSummary: 'Accessories 9% ahead of target. Parts and Service Plans Plus within 5% of target. Used vehicles 9% behind.',
-  wrr: { actual: 43075, target: 46847, bonus: 909929 },
-  tp: { salesOut: 2722923, forecast: 2883718, target: 2934819, reward: 302957 },
-  tpNote: 'Trade parts compared at the same working day of the quarter.',
-  cda: {
-    'North Manchester': { regs:{actual:350,target:337}, orders:{actual:286,target:348}, nonCounting:{actual:364,target:444},
-      parts:{actual:4425711,target:4525693}, accessories:{actual:938103,target:708570}, used:{actual:2199,target:2484}, spp:{actual:1597,target:1646},
-      wrr:{actual:17206,target:18580}, tp:{forecast:1385037,target:1381707} },
-    'South Manchester': { regs:{actual:316,target:351}, orders:{actual:223,target:356}, nonCounting:{actual:97,target:136},
-      parts:{actual:2383856,target:2454298}, accessories:{actual:452157,target:502520}, used:{actual:2288,target:2539}, spp:{actual:1621,target:1734},
-      wrr:{actual:17887,target:18622}, tp:{forecast:643362,target:639153} },
-    'West Yorkshire': { regs:{actual:178,target:202}, orders:{actual:117,target:212}, nonCounting:{actual:76,target:152},
-      parts:{actual:1630276,target:1838633}, accessories:{actual:272237,target:316690}, used:{actual:1131,target:1142}, spp:{actual:782,target:842},
-      wrr:{actual:8704,target:9645}, tp:{forecast:686881,target:801634} }
-  },
-  currentAt: '2026-12-07', prevAt: '2026-11-30',
-  prev: {
-    regs:{actual:813}, orders:{actual:580}, nonCounting:{actual:535}, parts:{actual:8260536}, accessories:{actual:1636115}, used:{actual:5549}, spp:{actual:3922},
-    wrr:{actual:42540}, tp:{salesOut:2677540,forecast:2939437},
-    cda: {
-      'North Manchester': { regs:{actual:335}, orders:{actual:257}, nonCounting:{actual:364}, parts:{actual:4350749}, accessories:{actual:923628}, used:{actual:2164}, spp:{actual:1561}, wrr:{actual:16969}, tp:{forecast:1412122} },
-      'South Manchester': { regs:{actual:301}, orders:{actual:210}, nonCounting:{actual:95}, parts:{actual:2321366}, accessories:{actual:442478}, used:{actual:2268}, spp:{actual:1584}, wrr:{actual:17677}, tp:{forecast:645801} },
-      'West Yorkshire': { regs:{actual:177}, orders:{actual:113}, nonCounting:{actual:76}, parts:{actual:1588421}, accessories:{actual:270009}, used:{actual:1117}, spp:{actual:777}, wrr:{actual:8587}, tp:{forecast:694775} }
-    }
-  }
+  period: 'Year to date 2026', regsCutoff: '31 October 2026', toyotaCutoff: '3 November 2026', q4CutoffMonth: 10,
+  regs: { actual: 3744, target: 3519, ly: 3655 },
+  orders: { actual: 4040, target: 3567, ly: 3495 },
+  nonCounting: { actual: 2659, target: 2318, ly: 2785 },
+  bch: [ { q: 'Q3', regs: 28, target: 66 }, { q: 'Q4 to date', regs: 18, target: 58 }, { q: '', regs: '', target: '' }, { q: '', regs: '', target: '' } ],
+  bchNote: 'Fleet BCH tracked from Q3 2026.',
+  parts: { actual: 7596492, target: 7937159 },
+  accessories: { actual: 1532991, target: 1407440 },
+  used: { actual: 5204, target: 5604 },
+  spp: { actual: 3675, target: 3897 },
+  vcfSummary: 'Accessories 9% ahead of target. Parts, used and Service Plans Plus all within 7% of target.',
+  wrr: { actual: 40232, target: 44069, ly: 40713, bonus: 818773 },
+  tp: { salesOut: 2453900, forecast: 3046241, target: 2934819, reward: 343509, lySalesOut: 2300514, lyForecastPct: 74 },
+  tpNote: 'Trade parts compared at the same working day of the quarter.'
 };
 
 let data = load();
@@ -153,60 +121,28 @@ const pct = (a,t) => (n(a)==null || !n(t)) ? null : Math.round(n(a)/n(t)*100);
 const signed = (v, f=fmt) => v == null ? '–' : (v >= 0 ? '+' : '−') + f(Math.abs(v)).replace('£','£');
 const signedGbp = v => v == null ? '–' : (v >= 0 ? '+' : '−') + gbp(Math.abs(v));
 const status = p => p == null ? ['r','No data'] : p >= 100 ? ['g','Ahead of target'] : p >= 95 ? ['a','Close to target'] : ['r','Behind target'];
-function wow(a, prevA, f=fmt){
-  if (n(a)==null || n(prevA)==null) return '';
-  const diff = n(a) - n(prevA);
-  if (diff === 0) return `No change since last update (${f(prevA)})`;
-  return `${diff > 0 ? 'Up' : 'Down'} ${f(Math.abs(diff))} since last update (${f(prevA)})`;
+function yoy(a, ly){
+  if (n(a)==null || !n(ly)) return '';
+  const c = Math.round((n(a)-n(ly))/n(ly)*100);
+  return `${c >= 0 ? 'Up' : 'Down'} ${Math.abs(c)}% on last year (${fmt(ly)})`;
 }
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-function kpiCard(label, o, prevO, targetWord='target'){
+function kpiCard(label, o, targetWord='target'){
   const p = pct(o.actual, o.target), [c, word] = status(p);
   const gap = (n(o.actual)!=null && n(o.target)!=null) ? n(o.actual)-n(o.target) : null;
-  const w = prevO ? wow(o.actual, prevO.actual) : '';
   return `<div class="card"><p class="lbl">${label}</p><p class="big">${p==null?'–':p+'%'}</p>
     <p class="pill ${c}">${word}</p>
     <p class="p">${fmt(o.actual)} v ${fmt(o.target)} ${targetWord} · <b>${signed(gap)}</b></p>
-    ${w ? `<p class="p">${w}</p>` : ''}</div>`;
+    ${yoy(o.actual, o.ly) ? `<p class="p">${yoy(o.actual, o.ly)}</p>` : ''}</div>`;
 }
-function vcfTile(name, o, prevO, money){
+function vcfTile(name, o, money){
   const p = pct(o.actual, o.target), [c, word] = status(p);
   const f = money ? gbp : fmt;
   const gap = (n(o.actual)!=null && n(o.target)!=null) ? n(o.actual)-n(o.target) : null;
-  const w = prevO ? wow(o.actual, prevO.actual, f) : '';
   return `<div class="tile ${c}"><p class="name">${name}</p><p class="num">${p==null?'–':p+'%'}</p>
     <p class="st ${c}">${word}</p>
-    <p class="p" style="font-size:28px">Actual ${f(o.actual)}<br>Target ${f(o.target)}<br><b>Gap ${money ? signedGbp(gap) : signed(gap)}</b></p>
-    ${w ? `<p class="p" style="font-size:24px">${w}</p>` : ''}</div>`;
-}
-function orderBankCard(o, prevO){
-  const mp = pct(o.monthActual, o.monthTarget), [mc, mw] = status(mp);
-  const qp = pct(o.actual, o.target);
-  const qGap = (n(o.actual)!=null && n(o.target)!=null) ? n(o.actual)-n(o.target) : null;
-  const w = prevO ? wow(o.actual, prevO.actual) : '';
-  return `<div class="card"><p class="lbl">Order bank · ${esc(o.month)}</p><p class="big">${mp==null?'–':mp+'%'}</p>
-    <p class="pill ${mc}">${mw}</p>
-    <p class="p">${fmt(o.monthActual)} v ${fmt(o.monthTarget)} ${esc(o.month)} target</p>
-    <p class="p">Quarter to date ${fmt(o.actual)} v ${fmt(o.target)} target (${qp==null?'–':qp+'%'}) · <b>${signed(qGap)}</b></p>
-    ${w ? `<p class="p" style="font-size:24px">${w}</p>` : ''}</div>`;
-}
-function cdaMini(label, o, prevO){
-  const p = pct(o.actual, o.target), [c] = status(p);
-  const gap = (n(o.actual)!=null && n(o.target)!=null) ? n(o.actual)-n(o.target) : null;
-  const w = prevO ? wow(o.actual, prevO.actual) : '';
-  return `<div class="mini ${c}"><p class="lbl2">${label}</p><p class="num2">${p==null?'–':p+'%'}</p>
-    <p class="p2">${fmt(o.actual)} v ${fmt(o.target)} · <b>${signed(gap)}</b></p>
-    ${w ? `<p class="p2">${w}</p>` : ''}</div>`;
-}
-function cdaVcfMini(label, o, prevO, money){
-  const p = pct(o.actual, o.target), [c] = status(p);
-  const f = money ? gbp : fmt;
-  const gap = (n(o.actual)!=null && n(o.target)!=null) ? n(o.actual)-n(o.target) : null;
-  const w = prevO ? wow(o.actual, prevO.actual, f) : '';
-  return `<div class="mini ${c}"><p class="lbl2">${label}</p><p class="num2">${p==null?'–':p+'%'}</p>
-    <p class="p2">${f(o.actual)} v ${f(o.target)} · <b>${money?signedGbp(gap):signed(gap)}</b></p>
-    ${w ? `<p class="p2">${w}</p>` : ''}</div>`;
+    <p class="p" style="font-size:28px">Actual ${f(o.actual)}<br>Target ${f(o.target)}<br><b>Gap ${money ? signedGbp(gap) : signed(gap)}</b></p></div>`;
 }
 
 function render(){
@@ -215,12 +151,9 @@ function render(){
   const ncP = pct(d.nonCounting.actual, d.nonCounting.target);
   const bchRows = d.bch.filter(r => r.q && n(r.target));
   const bchA = bchRows.reduce((s,r)=>s+(n(r.regs)||0),0), bchT = bchRows.reduce((s,r)=>s+(n(r.target)||0),0);
-  const bchExpectedA = bchRows.reduce((s,r)=>s+(n(r.regs)||0)+(n(r.activeOrders)||0),0);
-  const bchP = pct(bchExpectedA, bchT), [bc, bw] = status(bchP);
-  const bchActualP = pct(bchA, bchT);
+  const bchP = pct(bchA, bchT), [bc, bw] = status(bchP);
   const tpP = pct(d.tp.forecast, d.tp.target), [tc, tw] = status(tpP);
-  const prev = d.prev || {};
-  const tpSalesWow = prev.tp ? wow(d.tp.salesOut, prev.tp.salesOut, gbp) : '';
+  const tpYoy = (n(d.tp.salesOut)!=null && n(d.tp.lySalesOut)) ? Math.round((d.tp.salesOut - d.tp.lySalesOut)/d.tp.lySalesOut*100) : null;
   const wrrP = pct(d.wrr.actual, d.wrr.target), [wc, ww] = status(wrrP);
   const wrrGap = (n(d.wrr.actual)!=null && n(d.wrr.target)!=null) ? d.wrr.actual - d.wrr.target : null;
 
@@ -232,19 +165,18 @@ function render(){
       <p class="foot">Registrations and order bank to ${esc(d.regsCutoff)} · VCF, WRR and trade parts from Toyota export, ${esc(d.toyotaCutoff)}</p></div>`,
 
     `<div class="slide light"><h2>New cars: ${both(regsP,ordP) ? 'ahead on registrations and orders' : 'registrations and orders against target'}</h2>
-      <div class="cards">${kpiCard('Registrations', d.regs, prev.regs)}${orderBankCard(d.orders, prev.orders)}</div>
+      <div class="cards">${kpiCard('Registrations', d.regs)}${kpiCard('Order bank', d.orders)}</div>
       <p class="foot">${esc(d.period)} to ${esc(d.regsCutoff)}. Registrations include counting fleet.</p></div>`,
 
     `<div class="slide light"><h2>Fleet: ${ncTitle}${bchRows.length ? (bchP >= 100 ? ', BCH ahead' : ', BCH building') : ''}</h2>
-      <div class="cards">${kpiCard('Non-counting fleet', d.nonCounting, prev.nonCounting, 'budget')}
+      <div class="cards">${kpiCard('Non-counting fleet', d.nonCounting, 'budget')}
       <div class="card"><p class="lbl">Fleet BCH</p><p class="big">${bchP==null?'–':bchP+'%'}</p><p class="pill ${bc}">${bw}</p>
-      <p class="p">${fmt(bchExpectedA)} v ${fmt(bchT)} target, including active orders · <b>${signed(bchExpectedA-bchT)}</b></p>
-      <p class="p" style="font-size:24px">Registered to date: ${fmt(bchA)} v ${fmt(bchT)} target (${bchActualP==null?'–':bchActualP+'%'})</p>
-      <p class="bch">${bchRows.map(r=>`${esc(r.q)}: ${fmt(r.regs)} regs${n(r.activeOrders)?` + ${fmt(r.activeOrders)} active orders`:''} v ${fmt(r.target)}`).join(' · ')}</p></div></div>
+      <p class="p">${fmt(bchA)} v ${fmt(bchT)} target · <b>${signed(bchA-bchT)}</b></p>
+      <p class="bch">${bchRows.map(r=>`${esc(r.q)}: ${fmt(r.regs)} v ${fmt(r.target)}`).join(' · ')}</p></div></div>
       <p class="foot">Non-counting to ${esc(d.regsCutoff)}, registered and unregistered units. ${esc(d.bchNote)}</p></div>`,
 
     `<div class="slide dark"><h2>VCF programme</h2>
-      <div class="tiles">${vcfTile('Part purchases', d.parts, prev.parts, true)}${vcfTile('Accessory purchases', d.accessories, prev.accessories, true)}${vcfTile('Used vehicles', d.used, prev.used)}${vcfTile('Service Plans Plus', d.spp, prev.spp)}</div>
+      <div class="tiles">${vcfTile('Part purchases', d.parts, true)}${vcfTile('Accessory purchases', d.accessories, true)}${vcfTile('Used vehicles', d.used)}${vcfTile('Service Plans Plus', d.spp)}</div>
       ${d.vcfSummary ? `<div class="panel">${esc(d.vcfSummary)}</div>` : ''}
       <p class="foot">Toyota VCF export, year to date as of ${esc(d.toyotaCutoff)}. SvO = sales v objective.</p></div>`,
 
@@ -252,29 +184,14 @@ function render(){
       <div class="cards">
       <div class="card"><p class="lbl">Trade parts (forecast)</p><p class="big">${tpP==null?'–':tpP+'%'}</p><p class="pill ${tc}">${tw}</p>
         <p class="p">${gbpM(d.tp.forecast)} forecast v ${gbpM(d.tp.target)} target</p>
-        <p class="p">Sales out ${gbpM(d.tp.salesOut)}${tpSalesWow ? `. ${tpSalesWow}` : ''}.</p>
+        <p class="p">Sales out ${gbpM(d.tp.salesOut)}${tpYoy==null?'':`, ${tpYoy>=0?'up':'down'} ${Math.abs(tpYoy)}% on last year`}.${n(d.tp.lyForecastPct)!=null?` Same point last year: ${d.tp.lyForecastPct}% forecast.`:''}</p>
         <p class="p">Reward payable <b>${gbp(d.tp.reward)}</b></p></div>
       <div class="card"><p class="lbl">WRR (CPUS unique)</p><p class="big">${wrrP==null?'–':wrrP+'%'}</p><p class="pill ${wc}">${ww}</p>
         <p class="p">${fmt(d.wrr.actual)} v ${fmt(d.wrr.target)} target · <b>${signed(wrrGap)}</b></p>
-        ${prev.wrr && wow(d.wrr.actual, prev.wrr.actual) ? `<p class="p">${wow(d.wrr.actual, prev.wrr.actual)}</p>` : ''}
+        ${yoy(d.wrr.actual, d.wrr.ly) ? `<p class="p">${yoy(d.wrr.actual, d.wrr.ly)}</p>` : ''}
         <p class="p">Bonus payable <b>${gbp(d.wrr.bonus)}</b></p></div></div>
       <p class="foot">Toyota export, year to date as of ${esc(d.toyotaCutoff)}. ${esc(d.tpNote)}</p></div>`
   ];
-
-  if (d.cda) {
-    Object.keys(d.cda).forEach(name => {
-      const cda = d.cda[name];
-      const prevCda = (prev.cda && prev.cda[name]) || {};
-      slides.push(`<div class="slide light"><h2>${esc(name)}</h2>
-        <div class="minis-wrap">
-        <div class="minis">${cdaMini('Registrations', cda.regs, prevCda.regs)}${cdaMini('Order bank', cda.orders, prevCda.orders)}${cdaMini('Non-counting fleet', cda.nonCounting, prevCda.nonCounting)}</div>
-        <div class="minis">${cdaVcfMini('Parts', cda.parts, prevCda.parts, true)}${cdaVcfMini('Accessories', cda.accessories, prevCda.accessories, true)}${cdaVcfMini('Used vehicles', cda.used, prevCda.used)}</div>
-        <div class="minis">${cdaVcfMini('Service Plans Plus', cda.spp, prevCda.spp)}${cdaMini('WRR (CPUS)', cda.wrr, prevCda.wrr)}${cdaVcfMini('Trade parts (forecast)', {actual:cda.tp.forecast, target:cda.tp.target}, prevCda.tp ? {actual:prevCda.tp.forecast} : null, true)}</div>
-        </div>
-        <p class="foot">${esc(d.period)} to ${esc(d.toyotaCutoff)}. Trade parts shown as forecast v target.</p></div>`);
-    });
-  }
-
   document.getElementById('slides').innerHTML = slides.map(s => `<div class="frame">${s}</div>`).join('');
   scale();
 }
@@ -291,13 +208,13 @@ const FIELDS = [
     ['period','Period label'],['regsCutoff','Regs cut-off (auto)'],['toyotaCutoff','Toyota export date (auto)'],
     ['q4CutoffMonth','YTD cutoff month','full','select',[[10,'October'],[11,'November'],[12,'December']]],
   ]],
-  ['Registrations (auto)', [['regs.actual','Actual'],['regs.target','Target']]],
-  ['Order bank (auto)', [['orders.actual','Quarter actual'],['orders.target','Quarter target'],['orders.month','Month label'],['orders.monthActual','Month actual'],['orders.monthTarget','Month target']]],
-  ['Non-counting fleet (auto)', [['nonCounting.actual','Actual'],['nonCounting.target','Budget']]],
-  ['Fleet BCH (manual - leave a quarter blank to hide it)', [0,1,2,3].flatMap(i => [[`bch.${i}.q`,'Quarter'],[`bch.${i}.regs`,'Regs'],[`bch.${i}.activeOrders`,'Active orders'],[`bch.${i}.target`,'Target']]).concat([['bchNote','Note','full']])],
+  ['Registrations (auto - LY manual)', [['regs.actual','Actual'],['regs.target','Target'],['regs.ly','Last year']]],
+  ['Order bank (auto - LY manual)', [['orders.actual','Actual'],['orders.target','Target'],['orders.ly','Last year']]],
+  ['Non-counting fleet (auto - LY manual)', [['nonCounting.actual','Actual'],['nonCounting.target','Budget'],['nonCounting.ly','Last year']]],
+  ['Fleet BCH (manual - leave a quarter blank to hide it)', [0,1,2,3].flatMap(i => [[`bch.${i}.q`,'Quarter'],[`bch.${i}.regs`,'Regs'],[`bch.${i}.target`,'Target']]).concat([['bchNote','Note','full']])],
   ['VCF (auto)', [['parts.actual','Parts actual £'],['parts.target','Parts target £'],[null],['accessories.actual','Accessories actual £'],['accessories.target','Accessories target £'],[null],['used.actual','Used actual'],['used.target','Used target'],[null],['spp.actual','SPP actual'],['spp.target','SPP target'],[null],['vcfSummary','Summary line (manual)','full','area']]],
-  ['WRR (auto)', [['wrr.actual','CPUS actual'],['wrr.target','Target'],['wrr.bonus','Bonus payable £']]],
-  ['Trade parts (auto)', [['tp.salesOut','Sales out £'],['tp.forecast','Forecast £'],['tp.target','Target £'],['tp.reward','Reward payable £'],['tpNote','Note (manual)','full']]]
+  ['WRR (auto - LY manual)', [['wrr.actual','CPUS actual'],['wrr.target','Target'],['wrr.ly','Last year'],['wrr.bonus','Bonus payable £']]],
+  ['Trade parts (auto - LY manual)', [['tp.salesOut','Sales out £'],['tp.forecast','Forecast £'],['tp.target','Target £'],['tp.reward','Reward payable £'],['tp.lySalesOut','LY sales out £'],['tp.lyForecastPct','LY forecast %'],['tpNote','Note (manual)','full']]]
 ];
 const get = p => p.split('.').reduce((o,k)=>o?.[k], data);
 function set(p, v){
@@ -315,14 +232,14 @@ function buildForm(){
     if (type === 'area') return `<label class="${cls||''}">${l}<textarea data-p="${p}">${v}</textarea></label>`;
     return `<label class="${cls||''}">${l}<input data-p="${p}" value="${v}"></label>`;
   }).join('')}</div>`).join('')
-    + `<p class="hint">Fields marked "auto" are overwritten each time you click "Update figures from dashboard" above - this also snapshots the current auto figures as the "last update" used for week-on-week comparisons. Fields marked "manual" are never touched by it.</p>`
-    + `<h2>Reset</h2><button type="button" id="resetBtn" style="font:600 13px Inter;padding:8px 12px;border-radius:6px;border:1px solid #cfccc4;background:#fff;cursor:pointer">Restore default figures</button>`;
+    + `<p class="hint">Fields marked "auto" are overwritten each time you click "Update figures from dashboard" above. Fields marked "manual" are never touched by it.</p>`
+    + `<h2>Reset</h2><button type="button" id="resetBtn" style="font:600 13px Inter;padding:8px 12px;border-radius:6px;border:1px solid #cfccc4;background:#fff;cursor:pointer">Restore November 2026 figures</button>`;
   f.querySelectorAll('[data-p]').forEach(el => {
     const handler = () => { set(el.dataset.p, el.value.replace(/[£,\s]/g, m => el.tagName==='TEXTAREA'||el.tagName==='SELECT'||/period|Cutoff|q$|Note/.test(el.dataset.p) ? m : '')); save(); render(); };
     el.addEventListener('input', handler);
     el.addEventListener('change', handler);
   });
-  document.getElementById('resetBtn').onclick = () => { if (confirm('Replace your figures with the default set?')) { data = structuredClone(DEFAULTS); save(); buildForm(); render(); } };
+  document.getElementById('resetBtn').onclick = () => { if (confirm('Replace your figures with the November 2026 set?')) { data = structuredClone(DEFAULTS); save(); buildForm(); render(); } };
 }
 
 document.getElementById('editBtn').onclick = e => {
@@ -347,20 +264,9 @@ const USER_SITES = ['Bolton','Bury','Rochdale','SQ','Bradford','Huddersfield','S
 const CDAS = ['NORTH CDA','WY CDA','SOUTH CDA'];
 const Q4_MONTHS = ['oct','nov','dec'];
 const ALL_MONTHS = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
-const MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-// Maps data.cda's own keys (used on screen and in the figures form) to the site/CDA names
-// the dashboard and Programmes Hub use internally.
-const CDA_SITES = {
-  'North Manchester': ['Bolton','Bury','Rochdale','SQ'],
-  'West Yorkshire': ['Bradford','Huddersfield','Silsden'],
-  'South Manchester': ['Denton','Altrincham','Stockport','Macclesfield']
-};
-const CDA_CENTRE = { 'North Manchester': 'NORTH CDA', 'West Yorkshire': 'WY CDA', 'South Manchester': 'SOUTH CDA' };
 
 function sumSite(rows, key){ return (rows||[]).filter(r=>USER_SITES.includes(r.centre)).reduce((a,r)=>a+(Number(r[key])||0),0); }
 function sumCda(rows, key){ return (rows||[]).filter(r=>CDAS.includes((r.centre||'').toUpperCase())).reduce((a,r)=>a+(Number(r[key])||0),0); }
-function sumSites(rows, key, sites){ return (rows||[]).filter(r=>sites.includes(r.centre)).reduce((a,r)=>a+(Number(r[key])||0),0); }
-function sumCdaOne(rows, key, centre){ return (rows||[]).filter(r=>(r.centre||'').toUpperCase()===centre).reduce((a,r)=>a+(Number(r[key])||0),0); }
 
 function loadFrame(url, isReady, timeoutMs=20000){
   return new Promise((resolve, reject)=>{
@@ -395,7 +301,7 @@ async function updateFromDashboard(){
   try{
     const [dash, prog] = await Promise.all([
       loadFrame('./index.html', d => Array.isArray(d.dashboard_orders) && d.dashboard_orders.length > 0),
-      loadFrame('./programmes.html', d => d.centre && d.centre.ytd && d.wrr && d.wrr.ytd && d.tradeParts && d.cda && d.cda.ytd && d.tradePartsCda),
+      loadFrame('./programmes.html', d => d.centre && d.centre.ytd && d.wrr && d.wrr.ytd && d.tradeParts),
     ]);
     frames.push(dash.el, prog.el);
     const dashData = dash.win.DATA, progData = prog.win.DATA;
@@ -416,48 +322,14 @@ async function updateFromDashboard(){
     const orderMonths = ALL_MONTHS.slice(0, cutoffMonth);
     let ordersActual = 0, ordersTarget = 0;
     orderMonths.forEach(m => { ordersActual += sumSite(dashData.dashboard_orders, m+'_orders'); ordersTarget += sumSite(dashData.dashboard_orders, m+'_target'); });
-    const currentMonthKey = ALL_MONTHS[cutoffMonth-1];
-    const orderMonthActual = sumSite(dashData.dashboard_orders, currentMonthKey+'_orders');
-    const orderMonthTarget = sumSite(dashData.dashboard_orders, currentMonthKey+'_target');
 
     // VCF / WRR / Trade Parts: Group "Total" rows already computed by the Programmes Hub
     const vcf = progData.centre.ytd.total.values;
     const wrr = progData.wrr.ytd.total;
     const tpTotal = (progData.tradeParts.rows||[]).find(r=>r.Period==='Total') || {};
 
-    // Roll the week-on-week baseline forward only the first time we pull fresh figures on a
-    // given day. Clicking "Update" again the same day (or the very first click after this
-    // baseline-tracking code shipped) must not flatten "prev" to whatever's already current -
-    // that's what was producing "no change since last update" on every card.
-    const todayStr = new Date().toISOString().slice(0,10);
-    if (data.currentAt !== todayStr) {
-      data.prev = data.prev || {};
-      data.prev.regs = { actual: data.regs.actual };
-      data.prev.orders = { actual: data.orders.actual };
-      data.prev.nonCounting = { actual: data.nonCounting.actual };
-      data.prev.parts = { actual: data.parts.actual };
-      data.prev.accessories = { actual: data.accessories.actual };
-      data.prev.used = { actual: data.used.actual };
-      data.prev.spp = { actual: data.spp.actual };
-      data.prev.wrr = { actual: data.wrr.actual };
-      data.prev.tp = { salesOut: data.tp.salesOut, forecast: data.tp.forecast };
-      data.prev.cda = data.prev.cda || {};
-      if (data.cda) {
-        Object.keys(data.cda).forEach(name => {
-          const c = data.cda[name];
-          data.prev.cda[name] = {
-            regs:{actual:c.regs.actual}, orders:{actual:c.orders.actual}, nonCounting:{actual:c.nonCounting.actual},
-            parts:{actual:c.parts.actual}, accessories:{actual:c.accessories.actual}, used:{actual:c.used.actual}, spp:{actual:c.spp.actual},
-            wrr:{actual:c.wrr.actual}, tp:{forecast:c.tp.forecast}
-          };
-        });
-      }
-      data.prevAt = data.currentAt || data.prevAt;
-    }
-
     data.regs.actual = regsActual; data.regs.target = regsTarget;
     data.orders.actual = ordersActual; data.orders.target = ordersTarget;
-    data.orders.month = MONTH_NAMES[cutoffMonth-1]; data.orders.monthActual = orderMonthActual; data.orders.monthTarget = orderMonthTarget;
     data.nonCounting.actual = ncActual; data.nonCounting.target = ncTarget;
     data.parts.actual = Math.round(vcf['Part Purchases'].actual); data.parts.target = Math.round(vcf['Part Purchases'].target);
     data.accessories.actual = Math.round(vcf['Accessory Purchases'].actual); data.accessories.target = Math.round(vcf['Accessory Purchases'].target);
@@ -469,45 +341,6 @@ async function updateFromDashboard(){
     data.tp.target = Math.round(tpTotal['SMROE Target']||0);
     data.tp.reward = Math.round(tpTotal['Reward Payable*']||0);
 
-    // CDA-level figures, same sources filtered/grouped to each CDA
-    const cdaWrrRows = (progData.wrr.ytd && progData.wrr.ytd.rows) || [];
-    const cdaVcfRows = (progData.cda.ytd && progData.cda.ytd.rows) || [];
-    const cdaTpRows = progData.tradePartsCda || [];
-    data.cda = data.cda || {};
-    Object.keys(CDA_SITES).forEach(name => {
-      const sites = CDA_SITES[name], centre = CDA_CENTRE[name];
-      let cdaRegsActual = sumCdaOne(dashData.ytd_regs, 'total', centre), cdaRegsTarget = sumCdaOne(dashData.ytd_regs, 'target', centre);
-      q4Months.forEach(m => { cdaRegsActual += sumCdaOne(dashData.q3_regs, m+'_total', centre); cdaRegsTarget += sumCdaOne(dashData.q3_regs, m+'_target', centre); });
-
-      let cdaNcActual = sumCdaOne(dashData.ytd_non, 'total', centre), cdaNcTarget = sumCdaOne(dashData.ytd_non, 'target', centre);
-      q4Months.forEach(m => { cdaNcActual += sumCdaOne(dashData.q3_non, m+'_total', centre); cdaNcTarget += sumCdaOne(dashData.q3_non, m+'_budget', centre); });
-
-      let cdaOrdersActual = 0, cdaOrdersTarget = 0;
-      orderMonths.forEach(m => { cdaOrdersActual += sumSites(dashData.dashboard_orders, m+'_orders', sites); cdaOrdersTarget += sumSites(dashData.dashboard_orders, m+'_target', sites); });
-
-      const vcfRow = cdaVcfRows.find(r => r.centre === name) || {};
-      const vcfVals = vcfRow.values || {};
-      const wrrGroup = cdaWrrRows.filter(r => (r['WRR Group']||'') === name);
-      const wrrActual = wrrGroup.reduce((a,r)=>a+(Number(r['CPUS Unique'])||0),0);
-      const wrrTarget = wrrGroup.reduce((a,r)=>a+(Number(r['Target'])||0),0);
-      const tpEntry = cdaTpRows.find(r => r.cda === name) || {};
-      const tpRow = (tpEntry.rows||[]).find(r => r.Period === 'Total') || {};
-
-      data.cda[name] = {
-        regs: { actual: cdaRegsActual, target: cdaRegsTarget },
-        orders: { actual: cdaOrdersActual, target: cdaOrdersTarget },
-        nonCounting: { actual: cdaNcActual, target: cdaNcTarget },
-        parts: { actual: Math.round((vcfVals['Part Purchases']||{}).actual||0), target: Math.round((vcfVals['Part Purchases']||{}).target||0) },
-        accessories: { actual: Math.round((vcfVals['Accessory Purchases']||{}).actual||0), target: Math.round((vcfVals['Accessory Purchases']||{}).target||0) },
-        used: { actual: Math.round((vcfVals['Used Vehicles']||{}).actual||0), target: Math.round((vcfVals['Used Vehicles']||{}).target||0) },
-        spp: { actual: Math.round((vcfVals['Service Plans Plus']||{}).actual||0), target: Math.round((vcfVals['Service Plans Plus']||{}).target||0) },
-        wrr: { actual: wrrActual, target: Math.round(wrrTarget) },
-        tp: { forecast: Math.round(tpRow['SMROE Sales Out (Forecast)*']||0), target: Math.round(tpRow['SMROE Target']||0) }
-      };
-    });
-
-    data.currentAt = todayStr;
-
     const year = new Date().getFullYear();
     data.regsCutoff = new Date(year, cutoffMonth, 0).toLocaleDateString('en-GB', { day:'numeric', month:'long', year:'numeric' });
     const importedTimes = [progData.centre.ytd.importedAt, progData.wrr.ytd.importedAt, (progData.tradeParts||{}).importedAt]
@@ -517,8 +350,7 @@ async function updateFromDashboard(){
     }
 
     save(); buildForm(); render();
-    const baselineDate = data.prevAt ? new Date(data.prevAt).toLocaleDateString('en-GB', { day:'numeric', month:'long' }) : null;
-    statusEl.textContent = 'Updated from dashboard just now.' + (baselineDate ? ` Week-on-week baseline: ${baselineDate}.` : '');
+    statusEl.textContent = 'Updated from dashboard just now.';
   } catch(err){
     console.error(err);
     statusEl.textContent = 'Update failed: ' + err.message + '. Figures unchanged.';
