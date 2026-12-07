@@ -94,24 +94,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Altrincham",
       "values": {
         "Part Purchases": {
-          "actual": 65462.88999999999,
-          "target": 76608.26523809523,
-          "svo": 0.8545147158279085
+          "actual": 92976.18,
+          "target": 83762.59083333332,
+          "svo": 1.109996468292145
         },
         "Accessory Purchases": {
-          "actual": 12166.97,
-          "target": 11180,
-          "svo": 1.0882799642218246
+          "actual": 12624.620000000003,
+          "target": 15270,
+          "svo": 0.8267596594629996
         },
         "Used Vehicles": {
-          "actual": 74,
-          "target": 93.80952380952381,
-          "svo": 0.7888324873096446
+          "actual": 81,
+          "target": 102.28571428571429,
+          "svo": 0.791899441340782
         },
         "Service Plans Plus": {
-          "actual": 49,
-          "target": 51.3,
-          "svo": 0.9551656920077973
+          "actual": 64,
+          "target": 61.95,
+          "svo": 1.033091202582728
         }
       }
     },
@@ -119,24 +119,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Bolton",
       "values": {
         "Part Purchases": {
-          "actual": 148198.09,
-          "target": 178234.1975,
-          "svo": 0.8314795481377808
+          "actual": 164399.95,
+          "target": 194879.2093238095,
+          "svo": 0.8435992252351279
         },
         "Accessory Purchases": {
-          "actual": 20340.38,
-          "target": 18210,
-          "svo": 1.1169895661724327
+          "actual": 21243.059999999998,
+          "target": 19730,
+          "svo": 1.0766882919412062
         },
         "Used Vehicles": {
-          "actual": 87,
-          "target": 116.28571428571429,
-          "svo": 0.7481572481572482
+          "actual": 95,
+          "target": 126.80952380952381,
+          "svo": 0.7491550882463387
         },
         "Service Plans Plus": {
-          "actual": 62,
-          "target": 73.4,
-          "svo": 0.8446866485013623
+          "actual": 73,
+          "target": 78.7,
+          "svo": 0.9275730622617535
         }
       }
     },
@@ -144,24 +144,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Bradford",
       "values": {
         "Part Purchases": {
-          "actual": 127980.38,
-          "target": 160544.40679047618,
-          "svo": 0.7971649872986548
+          "actual": 138728.63,
+          "target": 175537.39684285712,
+          "svo": 0.7903081194954218
         },
         "Accessory Purchases": {
-          "actual": 24062.03,
-          "target": 19690,
-          "svo": 1.2220431691213813
+          "actual": 25788.71,
+          "target": 22460,
+          "svo": 1.148206144256456
         },
         "Used Vehicles": {
-          "actual": 79,
-          "target": 67.42857142857143,
-          "svo": 1.1716101694915253
+          "actual": 86,
+          "target": 73.57142857142857,
+          "svo": 1.1689320388349516
         },
         "Service Plans Plus": {
-          "actual": 45,
-          "target": 49.25,
-          "svo": 0.9137055837563451
+          "actual": 48,
+          "target": 53.4,
+          "svo": 0.898876404494382
         }
       }
     },
@@ -169,24 +169,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Bury",
       "values": {
         "Part Purchases": {
-          "actual": 101189.5,
-          "target": 107289.8781952381,
-          "svo": 0.9431411583473225
+          "actual": 116642.88,
+          "target": 117309.51145238095,
+          "svo": 0.9943173282018863
         },
         "Accessory Purchases": {
-          "actual": 23847.32,
-          "target": 10700,
-          "svo": 2.2287214953271026
+          "actual": 26130.94,
+          "target": 13000,
+          "svo": 2.0100723076923077
         },
         "Used Vehicles": {
-          "actual": 74,
-          "target": 101.61904761904762,
-          "svo": 0.7282099343955014
+          "actual": 88,
+          "target": 110.85714285714286,
+          "svo": 0.7938144329896907
         },
         "Service Plans Plus": {
-          "actual": 33,
-          "target": 48.7,
-          "svo": 0.677618069815195
+          "actual": 43,
+          "target": 57,
+          "svo": 0.7543859649122807
         }
       }
     },
@@ -194,24 +194,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Denton",
       "values": {
         "Part Purchases": {
-          "actual": 103291.48000000001,
-          "target": 129286.68226666667,
-          "svo": 0.7989336425769751
+          "actual": 118794.13999999998,
+          "target": 141360.56250952382,
+          "svo": 0.8403626718165933
         },
         "Accessory Purchases": {
-          "actual": 12940.220000000001,
-          "target": 18870,
-          "svo": 0.6857562268150504
+          "actual": 17404.760000000002,
+          "target": 21920,
+          "svo": 0.7940127737226278
         },
         "Used Vehicles": {
-          "actual": 69,
-          "target": 83.04761904761904,
-          "svo": 0.8308486238532111
+          "actual": 72,
+          "target": 90.52380952380952,
+          "svo": 0.7953708574434508
         },
         "Service Plans Plus": {
-          "actual": 39,
-          "target": 56.6,
-          "svo": 0.6890459363957597
+          "actual": 51,
+          "target": 60.05,
+          "svo": 0.8492922564529559
         }
       }
     },
@@ -219,24 +219,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Huddersfield",
       "values": {
         "Part Purchases": {
-          "actual": 72032.8,
-          "target": 113632.47973333334,
-          "svo": 0.6339103060061942
+          "actual": 99606.57,
+          "target": 124244.4385904762,
+          "svo": 0.801698419100388
         },
         "Accessory Purchases": {
-          "actual": 17689.19,
-          "target": 13920,
-          "svo": 1.270775143678161
+          "actual": 17960.199999999997,
+          "target": 14370,
+          "svo": 1.2498399443284618
         },
         "Used Vehicles": {
-          "actual": 60,
-          "target": 87.95238095238095,
-          "svo": 0.6821873308067136
+          "actual": 63,
+          "target": 95.9047619047619,
+          "svo": 0.656901688182721
         },
         "Service Plans Plus": {
-          "actual": 58,
-          "target": 48.85,
-          "svo": 1.187308085977482
+          "actual": 57,
+          "target": 50.35,
+          "svo": 1.1320754716981132
         }
       }
     },
@@ -244,24 +244,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Macclesfield",
       "values": {
         "Part Purchases": {
-          "actual": 71419.59,
-          "target": 71443.11265238095,
-          "svo": 0.9996707498944593
+          "actual": 78822.74,
+          "target": 78115.07276190477,
+          "svo": 1.0090592917995764
         },
         "Accessory Purchases": {
-          "actual": 19138.129999999997,
-          "target": 15040,
-          "svo": 1.2724820478723402
+          "actual": 22609.28,
+          "target": 16130,
+          "svo": 1.4016912585244885
         },
         "Used Vehicles": {
-          "actual": 64,
-          "target": 87.95238095238095,
-          "svo": 0.7276664861938279
+          "actual": 71,
+          "target": 95.9047619047619,
+          "svo": 0.740317775571003
         },
         "Service Plans Plus": {
-          "actual": 54,
-          "target": 56.05,
-          "svo": 0.9634255129348797
+          "actual": 57,
+          "target": 60.85,
+          "svo": 0.9367296631059984
         }
       }
     },
@@ -269,24 +269,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Rochdale",
       "values": {
         "Part Purchases": {
-          "actual": 123599.5,
-          "target": 147084.8509857143,
-          "svo": 0.8403278731404139
+          "actual": 141824.03,
+          "target": 160820.8742619048,
+          "svo": 0.8818757555628787
         },
         "Accessory Purchases": {
-          "actual": 8839.730000000001,
-          "target": 9660,
-          "svo": 0.915085921325052
+          "actual": 14368.37,
+          "target": 12050,
+          "svo": 1.1923958506224066
         },
         "Used Vehicles": {
-          "actual": 66,
-          "target": 93.80952380952381,
-          "svo": 0.7035532994923858
+          "actual": 71,
+          "target": 102.28571428571429,
+          "svo": 0.6941340782122905
         },
         "Service Plans Plus": {
-          "actual": 47,
-          "target": 45.35,
-          "svo": 1.0363836824696802
+          "actual": 54,
+          "target": 51.75,
+          "svo": 1.0434782608695652
         }
       }
     },
@@ -294,24 +294,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Salford Quays",
       "values": {
         "Part Purchases": {
-          "actual": 404086.63,
-          "target": 391730.7202904762,
-          "svo": 1.0315418451235114
+          "actual": 440026.34,
+          "target": 428313.83715238096,
+          "svo": 1.02734560929782
         },
         "Accessory Purchases": {
-          "actual": 42770.43,
-          "target": 52910,
-          "svo": 0.8083619353619353
+          "actual": 48530.01,
+          "target": 61220,
+          "svo": 0.7927149624305783
         },
         "Used Vehicles": {
-          "actual": 89,
-          "target": 110.42857142857143,
-          "svo": 0.8059508408796895
+          "actual": 98,
+          "target": 120.42857142857143,
+          "svo": 0.8137603795966785
         },
         "Service Plans Plus": {
-          "actual": 59,
-          "target": 58.8,
-          "svo": 1.0034013605442178
+          "actual": 69,
+          "target": 69.15,
+          "svo": 0.9978308026030368
         }
       }
     },
@@ -319,24 +319,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Silsden",
       "values": {
         "Part Purchases": {
-          "actual": 29888.899999999998,
-          "target": 60723.812790476186,
-          "svo": 0.4922105287283232
+          "actual": 37654.11,
+          "target": 66394.71430952381,
+          "svo": 0.5671251151780136
         },
         "Accessory Purchases": {
-          "actual": 5870.04,
-          "target": 5860,
-          "svo": 1.0017133105802047
+          "actual": 6100.85,
+          "target": 6620,
+          "svo": 0.9215785498489426
         },
         "Used Vehicles": {
-          "actual": 34,
-          "target": 40.04761904761905,
-          "svo": 0.8489892984542211
+          "actual": 38,
+          "target": 43.666666666666664,
+          "svo": 0.8702290076335878
         },
         "Service Plans Plus": {
-          "actual": 19,
-          "target": 22.85,
-          "svo": 0.8315098468271335
+          "actual": 23,
+          "target": 26.15,
+          "svo": 0.8795411089866157
         }
       }
     },
@@ -344,24 +344,24 @@ window.SERVICE_DATA_CENTRE_Q4 = {
       "centre": "RRG Stockport",
       "values": {
         "Part Purchases": {
-          "actual": 144936.39,
-          "target": 169703.9438952381,
-          "svo": 0.8540543411853314
+          "actual": 161305.36000000002,
+          "target": 185552.32872857142,
+          "svo": 0.8693254409970773
         },
         "Accessory Purchases": {
-          "actual": 26433.260000000002,
-          "target": 21800,
-          "svo": 1.2125348623853212
+          "actual": 27718.83,
+          "target": 24970,
+          "svo": 1.1100853023628354
         },
         "Used Vehicles": {
-          "actual": 132,
-          "target": 169.04761904761904,
-          "svo": 0.7808450704225353
+          "actual": 135,
+          "target": 184.23809523809524,
+          "svo": 0.7327474799689843
         },
         "Service Plans Plus": {
-          "actual": 65,
-          "target": 90.7,
-          "svo": 0.7166482910694597
+          "actual": 73,
+          "target": 96.75,
+          "svo": 0.7545219638242894
         }
       }
     }
@@ -370,27 +370,27 @@ window.SERVICE_DATA_CENTRE_Q4 = {
     "centre": "Total",
     "values": {
       "Part Purchases": {
-        "actual": 1392086.1500000001,
-        "target": 1606282.3503380953,
-        "svo": 0.8666509656331526
+        "actual": 1590780.9300000002,
+        "target": 1756290.536766667,
+        "svo": 0.9057618296620956
       },
       "Accessory Purchases": {
-        "actual": 214097.69999999998,
-        "target": 197840,
-        "svo": 1.0821760008087342
+        "actual": 240479.63,
+        "target": 227740,
+        "svo": 1.0559393606744534
       },
       "Used Vehicles": {
-        "actual": 828,
-        "target": 1051.4285714285716,
-        "svo": 0.7874999999999999
+        "actual": 898,
+        "target": 1146.4761904761904,
+        "svo": 0.7832696461206181
       },
       "Service Plans Plus": {
-        "actual": 530,
-        "target": 601.85,
-        "svo": 0.8806180942095206
+        "actual": 612,
+        "target": 666.1,
+        "svo": 0.9187809638192463
       }
     }
   },
   "sheet": "Export",
-  "importedAt": "2026-11-30T18:37:11.137Z"
+  "importedAt": "2026-12-07T12:33:58.993Z"
 };
