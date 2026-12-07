@@ -384,60 +384,60 @@ window.SERVICE_DATA_TRADE_PARTS_SITES = [
         "Period": "Q1",
         "Working Days": 63,
         "Days to Date": 63,
-        "SMROE Sales Out To Date*": 93304.42930000005,
-        "SMROE Sales Out (Forecast)*": 93304.42930000002,
+        "SMROE Sales Out To Date*": 93165.83930000002,
+        "SMROE Sales Out (Forecast)*": 93165.8393,
         "SMROE Target": 96325.208,
-        "Target % Achieved (Forecast)*": 0.9686397905312597,
+        "Target % Achieved (Forecast)*": 0.967201018657546,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 8397.398637000002
+        "Reward Payable*": 8384.925537000001
       },
       {
         "Period": "Q2",
         "Working Days": 61,
         "Days to Date": 61,
-        "SMROE Sales Out To Date*": 88717.65010000003,
-        "SMROE Sales Out (Forecast)*": 88717.65010000001,
+        "SMROE Sales Out To Date*": 88611.86409999996,
+        "SMROE Sales Out (Forecast)*": 88611.86410000002,
         "SMROE Target": 86057.98610000001,
-        "Target % Achieved (Forecast)*": 1.030905487340936,
+        "Target % Achieved (Forecast)*": 1.0296762463977764,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 10646.118012
+        "Reward Payable*": 10633.423692000002
       },
       {
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 97145.265,
-        "SMROE Sales Out (Forecast)*": 97145.26499999997,
+        "SMROE Sales Out To Date*": 96485.805,
+        "SMROE Sales Out (Forecast)*": 96485.80499999998,
         "SMROE Target": 94085.0868,
-        "Target % Achieved (Forecast)*": 1.032525645711579,
+        "Target % Achieved (Forecast)*": 1.025516458363941,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 11657.431799999997
+        "Reward Payable*": 11578.296599999998
       },
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 42,
-        "SMROE Sales Out To Date*": 61752.39519999999,
-        "SMROE Sales Out (Forecast)*": 94671.73869,
+        "Days to Date": 47,
+        "SMROE Sales Out To Date*": 67192.0379,
+        "SMROE Sales Out (Forecast)*": 87963.323,
         "SMROE Target": 96885.23819999999,
-        "Target % Achieved (Forecast)*": 0.9771533873361525,
+        "Target % Achieved (Forecast)*": 0.9079125430689193,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 8520.4564821
+        "Reward Payable*": 7916.699069999999
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 231,
-        "SMROE Sales Out To Date*": 340919.7396000001,
-        "SMROE Sales Out (Forecast)*": 373839.0830899996,
+        "Days to Date": 236,
+        "SMROE Sales Out To Date*": 345455.54630000005,
+        "SMROE Sales Out (Forecast)*": 366226.8314,
         "SMROE Target": 373353.51910000003,
-        "Target % Achieved (Forecast)*": 1.0013005475110295,
-        "Target Reward %*": 0.12,
-        "Reward Payable*": 39221.4049311
+        "Target % Achieved (Forecast)*": 0.980911690032601,
+        "Target Reward %*": 0.09,
+        "Reward Payable*": 38513.344899
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-11-30T18:45:23.139Z"
+    "importedAt": "2026-12-07T12:27:00.967Z"
   },
   {
     "site": "RRG Bury",
@@ -457,60 +457,60 @@ window.SERVICE_DATA_TRADE_PARTS_SITES = [
         "Period": "Q1",
         "Working Days": 63,
         "Days to Date": 63,
-        "SMROE Sales Out To Date*": 32287.851599999987,
-        "SMROE Sales Out (Forecast)*": 32287.851599999984,
+        "SMROE Sales Out To Date*": 32162.175600000002,
+        "SMROE Sales Out (Forecast)*": 32162.1756,
         "SMROE Target": 32075.615899999997,
-        "Target % Achieved (Forecast)*": 1.0066167303119498,
+        "Target % Achieved (Forecast)*": 1.0026986138090026,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 3874.542191999998
+        "Reward Payable*": 3859.4610719999996
       },
       {
         "Period": "Q2",
         "Working Days": 61,
         "Days to Date": 61,
-        "SMROE Sales Out To Date*": 25921.977599999984,
-        "SMROE Sales Out (Forecast)*": 25921.977599999987,
+        "SMROE Sales Out To Date*": 25921.9776,
+        "SMROE Sales Out (Forecast)*": 25921.977599999984,
         "SMROE Target": 28656.7033,
-        "Target % Achieved (Forecast)*": 0.904569424076076,
+        "Target % Achieved (Forecast)*": 0.9045694240760759,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 2332.9779839999987
+        "Reward Payable*": 2332.9779839999983
       },
       {
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 28740.229000000007,
-        "SMROE Sales Out (Forecast)*": 28740.229000000007,
+        "SMROE Sales Out To Date*": 28567.375000000007,
+        "SMROE Sales Out (Forecast)*": 28567.37500000001,
         "SMROE Target": 31329.671299999998,
-        "Target % Achieved (Forecast)*": 0.9173485647134768,
+        "Target % Achieved (Forecast)*": 0.9118313028710266,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 2586.6206100000004
+        "Reward Payable*": 2571.0637500000007
       },
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 42,
-        "SMROE Sales Out To Date*": 20250.961099999997,
-        "SMROE Sales Out (Forecast)*": 31428.84012,
+        "Days to Date": 47,
+        "SMROE Sales Out To Date*": 22678.799399999996,
+        "SMROE Sales Out (Forecast)*": 31557.352,
         "SMROE Target": 32262.102,
-        "Target % Achieved (Forecast)*": 0.9741721143898188,
+        "Target % Achieved (Forecast)*": 0.9781554841032987,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 2828.5956108
+        "Reward Payable*": 2840.1616799999997
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 231,
-        "SMROE Sales Out To Date*": 107201.01930000004,
-        "SMROE Sales Out (Forecast)*": 118378.89832000005,
+        "Days to Date": 236,
+        "SMROE Sales Out To Date*": 109330.32759999996,
+        "SMROE Sales Out (Forecast)*": 118208.88019999996,
         "SMROE Target": 124324.0925,
-        "Target % Achieved (Forecast)*": 0.9521798706875745,
+        "Target % Achieved (Forecast)*": 0.9508123310853844,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 11622.736396799997
+        "Reward Payable*": 11603.664485999998
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-11-30T18:45:23.135Z"
+    "importedAt": "2026-12-07T12:27:00.962Z"
   },
   {
     "site": "RRG Rochdale",
@@ -530,60 +530,60 @@ window.SERVICE_DATA_TRADE_PARTS_SITES = [
         "Period": "Q1",
         "Working Days": 63,
         "Days to Date": 63,
-        "SMROE Sales Out To Date*": 72193.15350000003,
-        "SMROE Sales Out (Forecast)*": 72193.15350000003,
+        "SMROE Sales Out To Date*": 71582.86450000001,
+        "SMROE Sales Out (Forecast)*": 71582.86450000001,
         "SMROE Target": 75623.4847,
-        "Target % Achieved (Forecast)*": 0.9546393397023667,
+        "Target % Achieved (Forecast)*": 0.9465692408115122,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 6497.383815000002
+        "Reward Payable*": 6442.457805000001
       },
       {
         "Period": "Q2",
         "Working Days": 61,
         "Days to Date": 61,
-        "SMROE Sales Out To Date*": 69496.56910000004,
-        "SMROE Sales Out (Forecast)*": 69496.56910000001,
+        "SMROE Sales Out To Date*": 69003.58910000003,
+        "SMROE Sales Out (Forecast)*": 69003.58910000001,
         "SMROE Target": 67562.8419,
-        "Target % Achieved (Forecast)*": 1.028621164320798,
+        "Target % Achieved (Forecast)*": 1.021324549996468,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 8339.588292
+        "Reward Payable*": 8280.430692000002
       },
       {
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 74467.68519999998,
-        "SMROE Sales Out (Forecast)*": 74467.68519999999,
+        "SMROE Sales Out To Date*": 73929.08020000001,
+        "SMROE Sales Out (Forecast)*": 73929.0802,
         "SMROE Target": 73864.79890000001,
-        "Target % Achieved (Forecast)*": 1.008162024522888,
+        "Target % Achieved (Forecast)*": 1.0008702562107699,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 8936.122223999999
+        "Reward Payable*": 8871.489624
       },
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 42,
-        "SMROE Sales Out To Date*": 46153.45689999999,
-        "SMROE Sales Out (Forecast)*": 71446.9108,
+        "Days to Date": 47,
+        "SMROE Sales Out To Date*": 53204.82899999999,
+        "SMROE Sales Out (Forecast)*": 66031.5755,
         "SMROE Target": 76063.1561,
-        "Target % Achieved (Forecast)*": 0.9393103634310016,
-        "Target Reward %*": 0.09,
-        "Reward Payable*": 6430.221971999999
+        "Target % Achieved (Forecast)*": 0.8681151149340753,
+        "Target Reward %*": 0.05,
+        "Reward Payable*": 3301.5787750000004
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 231,
-        "SMROE Sales Out To Date*": 262310.86469999986,
-        "SMROE Sales Out (Forecast)*": 287604.3186,
+        "Days to Date": 236,
+        "SMROE Sales Out To Date*": 267720.36280000006,
+        "SMROE Sales Out (Forecast)*": 280547.10930000007,
         "SMROE Target": 293114.2816,
-        "Target % Achieved (Forecast)*": 0.9812019974942088,
+        "Target % Achieved (Forecast)*": 0.9571253497734724,
         "Target Reward %*": 0.09,
-        "Reward Payable*": 30203.316303
+        "Reward Payable*": 26895.956896000003
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-11-30T18:45:23.131Z"
+    "importedAt": "2026-12-07T12:27:00.960Z"
   },
   {
     "site": "RRG Salford Quays",
@@ -603,60 +603,60 @@ window.SERVICE_DATA_TRADE_PARTS_SITES = [
         "Period": "Q1",
         "Working Days": 63,
         "Days to Date": 63,
-        "SMROE Sales Out To Date*": 161731.23220000003,
-        "SMROE Sales Out (Forecast)*": 161731.2322,
+        "SMROE Sales Out To Date*": 161385.3372,
+        "SMROE Sales Out (Forecast)*": 161385.33720000004,
         "SMROE Target": 152456.0287,
-        "Target % Achieved (Forecast)*": 1.0608385485250411,
+        "Target % Achieved (Forecast)*": 1.0585697304077817,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 19407.747864
+        "Reward Payable*": 19366.240464000002
       },
       {
         "Period": "Q2",
         "Working Days": 61,
         "Days to Date": 61,
-        "SMROE Sales Out To Date*": 145162.26550000004,
-        "SMROE Sales Out (Forecast)*": 145162.2655,
+        "SMROE Sales Out To Date*": 145051.6015,
+        "SMROE Sales Out (Forecast)*": 145051.6015,
         "SMROE Target": 136205.87060000002,
-        "Target % Achieved (Forecast)*": 1.0657563059547008,
+        "Target % Achieved (Forecast)*": 1.0649438299614669,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 17419.47186
+        "Reward Payable*": 17406.19218
       },
       {
         "Period": "Q3",
         "Working Days": 65,
         "Days to Date": 65,
-        "SMROE Sales Out To Date*": 151611.74459999992,
-        "SMROE Sales Out (Forecast)*": 151611.7446,
+        "SMROE Sales Out To Date*": 151345.36259999993,
+        "SMROE Sales Out (Forecast)*": 151345.36259999996,
         "SMROE Target": 148910.5396,
-        "Target % Achieved (Forecast)*": 1.0181397838410629,
+        "Target % Achieved (Forecast)*": 1.0163509111345668,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 18193.409352
+        "Reward Payable*": 18161.443511999994
       },
       {
         "Period": "Q4",
         "Working Days": 64,
-        "Days to Date": 42,
-        "SMROE Sales Out To Date*": 115253.62319999994,
-        "SMROE Sales Out (Forecast)*": 173794.95131999996,
+        "Days to Date": 47,
+        "SMROE Sales Out To Date*": 126389.57749999993,
+        "SMROE Sales Out (Forecast)*": 162272.30582499996,
         "SMROE Target": 153342.401,
-        "Target % Achieved (Forecast)*": 1.1333783101518018,
+        "Target % Achieved (Forecast)*": 1.0582350658837014,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 20855.394158399995
+        "Reward Payable*": 19472.676698999996
       },
       {
         "Period": "Total",
         "Working Days": 253,
-        "Days to Date": 231,
-        "SMROE Sales Out To Date*": 573758.8655,
-        "SMROE Sales Out (Forecast)*": 632300.1936200005,
+        "Days to Date": 236,
+        "SMROE Sales Out To Date*": 584171.8788000003,
+        "SMROE Sales Out (Forecast)*": 620054.6071250003,
         "SMROE Target": 590914.8399,
-        "Target % Achieved (Forecast)*": 1.0700360710639862,
+        "Target % Achieved (Forecast)*": 1.04931297245798,
         "Target Reward %*": 0.12,
-        "Reward Payable*": 75876.0232344
+        "Reward Payable*": 74406.55285499999
       }
     ],
     "sheet": "Export",
-    "importedAt": "2026-11-30T18:45:23.126Z"
+    "importedAt": "2026-12-07T12:27:00.956Z"
   },
   {
     "site": "RRG Altrincham",
