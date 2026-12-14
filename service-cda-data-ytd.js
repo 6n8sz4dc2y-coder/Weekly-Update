@@ -94,24 +94,24 @@ window.SERVICE_DATA_CDA_YTD = {
       "centre": "North Manchester",
       "values": {
         "Part Purchases": {
-          "actual": 4425711.19,
-          "target": 4525692.788890476,
-          "svo": 0.97790800137033
+          "actual": 4513431.4399999995,
+          "target": 4597226.394628571,
+          "svo": 0.9817727152340205
         },
         "Accessory Purchases": {
-          "actual": 938102.64,
-          "target": 708570,
-          "svo": 1.3239378466488845
+          "actual": 953520.9499999998,
+          "target": 715810,
+          "svo": 1.3320866570738044
         },
         "Used Vehicles": {
-          "actual": 2199,
-          "target": 2484.3809523809523,
-          "svo": 0.8851299547650081
+          "actual": 2227,
+          "target": 2519.8571428571427,
+          "svo": 0.8837802596519078
         },
         "Service Plans Plus": {
-          "actual": 1597,
-          "target": 1645.5,
-          "svo": 0.9705256760862959
+          "actual": 1615,
+          "target": 1666.65,
+          "svo": 0.969009690096901
         }
       }
     },
@@ -119,24 +119,24 @@ window.SERVICE_DATA_CDA_YTD = {
       "centre": "South Manchester",
       "values": {
         "Part Purchases": {
-          "actual": 2383856.42,
-          "target": 2454297.5477333334,
-          "svo": 0.9712988639872173
+          "actual": 2426271.38,
+          "target": 2493090.4488999997,
+          "svo": 0.9731982973463792
         },
         "Accessory Purchases": {
-          "actual": 452157.24000000005,
-          "target": 502520,
-          "svo": 0.8997795908620554
+          "actual": 457883.36,
+          "target": 505990,
+          "svo": 0.9049257099942686
         },
         "Used Vehicles": {
-          "actual": 2288,
-          "target": 2538.9523809523807,
-          "svo": 0.9011590832364306
+          "actual": 2317,
+          "target": 2575.1428571428573,
+          "svo": 0.8997559081326971
         },
         "Service Plans Plus": {
-          "actual": 1621,
-          "target": 1734.2,
-          "svo": 0.9347249452196978
+          "actual": 1643,
+          "target": 1750.65,
+          "svo": 0.9385085539656699
         }
       }
     },
@@ -144,24 +144,24 @@ window.SERVICE_DATA_CDA_YTD = {
       "centre": "West Yorkshire",
       "values": {
         "Part Purchases": {
-          "actual": 1630276,
-          "target": 1838632.5175428572,
-          "svo": 0.8866785420387843
+          "actual": 1658242.9199999997,
+          "target": 1867694.1484714288,
+          "svo": 0.8878557130765498
         },
         "Accessory Purchases": {
-          "actual": 272237.18,
-          "target": 316690,
-          "svo": 0.8596330165145726
+          "actual": 274548.41000000003,
+          "target": 320930,
+          "svo": 0.8554775496214129
         },
         "Used Vehicles": {
-          "actual": 1131,
-          "target": 1142.142857142857,
-          "svo": 0.9902439024390244
+          "actual": 1147,
+          "target": 1158.5714285714287,
+          "svo": 0.9900123304562268
         },
         "Service Plans Plus": {
-          "actual": 782,
-          "target": 841.75,
-          "svo": 0.929016929016929
+          "actual": 791,
+          "target": 853,
+          "svo": 0.9273153575615475
         }
       }
     }
@@ -170,27 +170,27 @@ window.SERVICE_DATA_CDA_YTD = {
     "centre": "Total",
     "values": {
       "Part Purchases": {
-        "actual": 8439843.61,
-        "target": 8818622.854166668,
-        "svo": 0.9570478009514035
+        "actual": 8597945.74,
+        "target": 8958010.992,
+        "svo": 0.9598052232441378
       },
       "Accessory Purchases": {
-        "actual": 1662497.0599999998,
-        "target": 1527780,
-        "svo": 1.0881783110133656
+        "actual": 1685952.72,
+        "target": 1542730,
+        "svo": 1.0928371912129795
       },
       "Used Vehicles": {
-        "actual": 5618,
-        "target": 6165.476190476191,
-        "svo": 0.911202934929523
+        "actual": 5691,
+        "target": 6253.571428571428,
+        "svo": 0.9100399771559109
       },
       "Service Plans Plus": {
-        "actual": 4000,
-        "target": 4221.45,
-        "svo": 0.9475417214464225
+        "actual": 4049,
+        "target": 4270.3,
+        "svo": 0.9481769430719152
       }
     }
   },
   "sheet": "Export",
-  "importedAt": "2026-12-07T12:38:45.821Z"
+  "importedAt": "2026-12-14T13:12:00.194Z"
 };
